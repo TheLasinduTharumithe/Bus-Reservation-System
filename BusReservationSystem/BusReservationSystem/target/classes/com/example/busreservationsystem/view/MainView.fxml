@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:controller="com.example.busreservationsystem.controller.MainController"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      alignment="CENTER"
+      spacing="20"
+      prefWidth="600"
+      prefHeight="400"
+      stylesheets="@styles.css"
+      styleClass="main-menu">
+
+    <padding>
+        <Insets top="40" bottom="40" left="30" right="30"/>
+    </padding>
+
+    <children>
+        <Label text="Bus Reservation System" styleClass="h1-label"/>
+
+        <Button fx:id="customerManagementButton"
+                text="Manage Customers"
+                onAction="#handleCustomerManagement"
+                styleClass="button"/>
+
+        <Button fx:id="busManagementButton"
+                text="Manage Buses"
+                onAction="#handleBusManagement"
+                styleClass="button"/>
+
+        <Button fx:id="reservationButton"
+                text="Make a Reservation"
+                onAction="#handleReservation"
+                styleClass="button"/>
+
+        <Button fx:id="reportsButton"
+                text="View Reports &amp; Analysis"
+                onAction="#handleReports"
+                styleClass="button"/>
+    </children>
+</VBox>

@@ -1,0 +1,293 @@
+/* Modern JavaFX CSS Stylesheet for Bus Reservation System */
+
+/* Root Styling */
+.root {
+    -fx-font-family: "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 14px;
+}
+
+/* Main Container Styling */
+.border-pane {
+    -fx-background-color: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 10, 0, 0, 2);
+}
+
+/* Header Styling */
+.h1-label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 3, 0, 0, 1);
+}
+
+.h2-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #34495e;
+    -fx-padding: 5px 0;
+}
+
+/* Button Styling */
+.button {
+    -fx-background-color: linear-gradient(to bottom, #3498db, #2e86c1);
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-padding: 12px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 8, 0, 0, 2);
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+    -fx-border-width: 2px;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #5dade2, #2e86c1);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 12, 0, 0, 4);
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #2e86c1, #21618c);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 4, 0, 0, 1);
+}
+
+.button:focused {
+    -fx-border-color: #e74c3c;
+    -fx-border-width: 2px;
+}
+
+/* Special Buttons */
+#backButton {
+    -fx-background-color: linear-gradient(to bottom, #bdc3c7, #95a5a6);
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 13px;
+    -fx-padding: 8px 16px;
+}
+
+#backButton:hover {
+    -fx-background-color: linear-gradient(to bottom, #d5d8dc, #aab7b8);
+}
+
+#deleteBusButton, #deleteCustomerButton {
+    -fx-background-color: linear-gradient(to bottom, #e74c3c, #c0392b);
+}
+
+#deleteBusButton:hover, #deleteCustomerButton:hover {
+    -fx-background-color: linear-gradient(to bottom, #f1948a, #e74c3c);
+}
+
+#addBusButton, #addCustomerButton, #makeReservationButton {
+    -fx-background-color: linear-gradient(to bottom, #27ae60, #229954);
+}
+
+#addBusButton:hover, #addCustomerButton:hover, #makeReservationButton:hover {
+    -fx-background-color: linear-gradient(to bottom, #2ecc71, #27ae60);
+}
+
+/* TextField Styling */
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px 12px;
+    -fx-font-size: 14px;
+    -fx-text-fill: #2c3e50;
+    -fx-prompt-text-fill: #7f8c8d;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 4, 0, 0, 1);
+}
+
+.text-field:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(52, 152, 219, 0.5), 6, 0, 0, 2);
+}
+
+/* TextArea Styling */
+.text-area {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 12px;
+    -fx-font-size: 13px;
+    -fx-font-family: "Consolas", "Monaco", monospace;
+    -fx-text-fill: #2c3e50;
+}
+
+.text-area:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2px;
+}
+
+/* ComboBox Styling */
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 12px;
+    -fx-font-size: 14px;
+}
+
+.combo-box:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2px;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: #3498db;
+    -fx-background-radius: 0 6px 6px 0;
+}
+
+.combo-box .arrow {
+    -fx-background-color: #ffffff;
+}
+
+/* TableView Styling */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, #2c3e50, #1a252f);
+    -fx-background-radius: 8px 8px 0 0;
+}
+
+.table-view .column-header {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: 600;
+    -fx-font-size: 13px;
+    -fx-padding: 12px 8px;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 13px;
+    -fx-padding: 10px 8px;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #f4f6f7;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #d6eaf8;
+    -fx-text-fill: #2c3e50;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #ebf5fb;
+}
+
+/* Label Styling */
+.label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+}
+
+/* GridPane Styling */
+.grid-pane {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+    -fx-padding: 15px;
+}
+
+/* Chart Styling */
+.chart {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.main-menu .button {
+    -fx-font-size: 16px;
+    -fx-padding: 15px 25px;
+    -fx-pref-width: 250px;
+    -fx-background-color: linear-gradient(to right, #3498db, #5dade2);
+}
+
+.chart-title {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+}
+
+.axis-label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 12px;
+    -fx-font-weight: 500;
+}
+
+.chart-bar {
+    -fx-background-color: linear-gradient(to top, #ed38b4, #ed38b4);
+}
+
+/* Scroll Pane Styling */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar {
+    -fx-background-color: #e0e0e0;
+    -fx-background-radius: 6px;
+}
+
+.scroll-pane .scroll-bar .thumb {
+    -fx-background-color: #bdc3c7;
+    -fx-background-radius: 6px;
+}
+
+.scroll-pane .scroll-bar .thumb:hover {
+    -fx-background-color: #95a5a6;
+}
+
+/* Main Menu Specific */
+.main-menu .button {
+    -fx-font-size: 16px;
+    -fx-padding: 15px 25px;
+    -fx-pref-width: 250px;
+    -fx-background-color: linear-gradient(to right, #3498db, #5dade2);
+}
+
+.main-menu .button:hover {
+    -fx-background-color: linear-gradient(to right, #5dade2, #85c1e9);
+}
+
+/* Focus / States */
+.button:focused,
+.text-field:focused,
+.combo-box:focused,
+.table-view:focused {
+    -fx-border-color: #e74c3c;
+    -fx-border-width: 2px;
+}
+
+.error {
+    -fx-border-color: #e74c3c;
+    -fx-border-width: 2px;
+}
+
+.success {
+    -fx-border-color: #27ae60;
+    -fx-border-width: 2px;
+}
